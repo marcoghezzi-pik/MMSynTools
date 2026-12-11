@@ -1,0 +1,32 @@
+# Target & Build Output
+target/
+*.class
+
+# Log files
+*.log
+
+# SQLite local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Eclipse files (keep .project & .classpath for simple project setup, ignore local metadata)
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# Eclipse project-specific settings that should not be shared
+.settings/org.eclipse.jdt.apt.core.prefs
+.settings/org.eclipse.m2e.core.prefs.bak
+
+# OS specific files
+.DS_Store
+Thumbs.db

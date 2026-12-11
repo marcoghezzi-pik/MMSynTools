@@ -1,0 +1,154 @@
+/* Modern dark theme for MMSynTools Financial Trading Platform */
+
+.root {
+    -fx-base: #1e1e24;
+    -fx-background: #18181c;
+    -fx-control-inner-background: #25252c;
+    -fx-text-fill: #e0e0e0;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 12px;
+}
+
+/* Menu Bar */
+.menu-bar {
+    -fx-background-color: #2b2b36;
+    -fx-border-color: #383848;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu-item:hover, .menu-item:focused {
+    -fx-background-color: #3d3d4e;
+}
+
+/* Tool Bar */
+.tool-bar {
+    -fx-background-color: #25252f;
+    -fx-border-color: #383848;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 6 10 6 10;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #353545;
+    -fx-text-fill: #f0f0f0;
+    -fx-background-radius: 4;
+    -fx-padding: 5 12 5 12;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #45455a;
+}
+
+.button-primary {
+    -fx-background-color: #007acc;
+    -fx-text-fill: white;
+}
+
+.button-primary:hover {
+    -fx-background-color: #0098ff;
+}
+
+.button-success {
+    -fx-background-color: #28a745;
+    -fx-text-fill: white;
+}
+
+.button-success:hover {
+    -fx-background-color: #34ce57;
+}
+
+.button-danger {
+    -fx-background-color: #dc3545;
+    -fx-text-fill: white;
+}
+
+.button-danger:hover {
+    -fx-background-color: #e4606d;
+}
+
+/* Badges for Trading Position */
+.badge-flat {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+    -fx-padding: 3 8 3 8;
+    -fx-background-radius: 3;
+    -fx-font-weight: bold;
+}
+
+.badge-long {
+    -fx-background-color: #28a745;
+    -fx-text-fill: white;
+    -fx-padding: 3 8 3 8;
+    -fx-background-radius: 3;
+    -fx-font-weight: bold;
+}
+
+.badge-short {
+    -fx-background-color: #dc3545;
+    -fx-text-fill: white;
+    -fx-padding: 3 8 3 8;
+    -fx-background-radius: 3;
+    -fx-font-weight: bold;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-color: #1e1e24;
+    -fx-table-cell-border-color: #2d2d38;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2b2b36;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-font-weight: bold;
+    -fx-border-color: #383848;
+    -fx-border-width: 0 1 1 0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #212128;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #1a1a20;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #005a9e;
+}
+
+/* Status Bar */
+.status-bar {
+    -fx-background-color: #18181e;
+    -fx-border-color: #2e2e3a;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 4 10 4 10;
+}
+
+/* Chart Canvas container */
+.chart-container {
+    -fx-background-color: #141418;
+    -fx-border-color: #2e2e3a;
+    -fx-border-width: 1;
+}
+
+/* TabPane */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #25252f;
+}
+
+.tab {
+    -fx-background-color: #30303c;
+    -fx-background-radius: 4 4 0 0;
+}
+
+.tab:selected {
+    -fx-background-color: #1e1e24;
+    -fx-border-color: #007acc;
+    -fx-border-width: 2 0 0 0;
+}
